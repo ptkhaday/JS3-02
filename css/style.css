@@ -1,5 +1,10 @@
 :root {
   --dark: #172033;
+  --blue: #4f6df5;
+  --light: #ffffff;
+  --gray: #59647a;
+  --light-pink: #ffe9e9;
+
 }
 * {
   box-sizing: border-box;
@@ -280,4 +285,12 @@ h1 {
 .footer__contacts strong {
   color: #ffffff;
   margin-bottom: 4px;
+}
+.footer__contacts a {
+  color: #ffe9e9;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.footer__contacts a:hover {
+  color: #4f6df5;
 }
